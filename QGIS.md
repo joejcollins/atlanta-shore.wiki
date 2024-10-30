@@ -1,7 +1,6 @@
 ---
 title: QGIS Setup Notes
 ---
-
 # QGis Setup Notes
 
 Using QGIS version 3.4.3-Madeira
